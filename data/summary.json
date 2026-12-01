@@ -1,28 +1,28 @@
 {
-  "latest_date": "2026-11-25",
-  "latest_close": 149.3,
-  "open": 144.06,
-  "high": 150.37,
-  "low": 141.17,
-  "volume": 366571900,
-  "price_change": -6.08,
-  "pct_change": -3.91,
+  "latest_date": "2026-11-27",
+  "latest_close": 150.49,
+  "open": 151.9,
+  "high": 151.98,
+  "low": 145.39,
+  "volume": 185759600,
+  "price_change": 1.19,
+  "pct_change": 0.8,
   "all_time_high": 239.24,
   "all_time_low": 94.07,
-  "ytd_return": -20.76,
-  "vol_avg30": 266919246,
-  "rsi_latest": 37.7,
-  "lr_next_price": 153.41,
-  "rf_next_price": 160.82,
+  "ytd_return": -20.13,
+  "vol_avg30": 268874970,
+  "rsi_latest": 35.8,
+  "lr_next_price": 158.6,
+  "rf_next_price": 159.03,
   "lr_metrics": {
-    "mae": 8.8197,
-    "rmse": 11.0864,
-    "r2": 0.7766
+    "mae": 8.8623,
+    "rmse": 11.1073,
+    "r2": 0.7874
   },
   "rf_metrics": {
-    "mae": 8.7849,
-    "rmse": 11.018,
-    "r2": 0.7794
+    "mae": 9.3757,
+    "rmse": 11.5462,
+    "r2": 0.7703
   },
-  "generated_at": "2026-11-28 00:49 UTC"
+  "generated_at": "2026-12-01 08:04 UTC"
 }
